@@ -1,0 +1,1 @@
+enum LED_Color { RED, GREEN, BLUE, LED_COUNT };
